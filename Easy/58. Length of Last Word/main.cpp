@@ -18,7 +18,7 @@ public:
 					continue;	
 				}
 			} else { // kalo misal dia bukan spasi
-        		word[counterWord++] = s[i];
+        		counterWord++;
 //        		cout << s[i];
 //				cout << counterWord << " ";
 			}
